@@ -7,414 +7,1008 @@
       "time": "10:00–10:30",
       "court": 1,
       "phase": "小组赛",
-      "a": "A1",
-      "b": "A6",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A6"
+      },
+      "stage": "group",
+      "aLabel": "A1",
+      "bLabel": "A6",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 2,
       "time": "10:00–10:30",
       "court": 2,
       "phase": "小组赛",
-      "a": "A2",
-      "b": "A5",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A2"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A5"
+      },
+      "stage": "group",
+      "aLabel": "A2",
+      "bLabel": "A5",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 3,
       "time": "10:00–10:30",
       "court": 3,
       "phase": "小组赛",
-      "a": "A3",
-      "b": "A4",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A3"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A4"
+      },
+      "stage": "group",
+      "aLabel": "A3",
+      "bLabel": "A4",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 4,
       "time": "10:30–11:00",
       "court": 1,
       "phase": "小组赛",
-      "a": "B1",
-      "b": "B6",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B6"
+      },
+      "stage": "group",
+      "aLabel": "B1",
+      "bLabel": "B6",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 5,
       "time": "10:30–11:00",
       "court": 2,
       "phase": "小组赛",
-      "a": "B2",
-      "b": "B5",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B2"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B5"
+      },
+      "stage": "group",
+      "aLabel": "B2",
+      "bLabel": "B5",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 6,
       "time": "10:30–11:00",
       "court": 3,
       "phase": "小组赛",
-      "a": "B3",
-      "b": "B4",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B3"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B4"
+      },
+      "stage": "group",
+      "aLabel": "B3",
+      "bLabel": "B4",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 7,
       "time": "11:00–11:30",
       "court": 1,
       "phase": "小组赛",
-      "a": "A1",
-      "b": "A5",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A5"
+      },
+      "stage": "group",
+      "aLabel": "A1",
+      "bLabel": "A5",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 8,
       "time": "11:00–11:30",
       "court": 2,
       "phase": "小组赛",
-      "a": "A6",
-      "b": "A4",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A6"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A4"
+      },
+      "stage": "group",
+      "aLabel": "A6",
+      "bLabel": "A4",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 9,
       "time": "11:00–11:30",
       "court": 3,
       "phase": "小组赛",
-      "a": "A2",
-      "b": "A3",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A2"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A3"
+      },
+      "stage": "group",
+      "aLabel": "A2",
+      "bLabel": "A3",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 10,
       "time": "11:30–12:00",
       "court": 1,
       "phase": "小组赛",
-      "a": "B1",
-      "b": "B5",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B5"
+      },
+      "stage": "group",
+      "aLabel": "B1",
+      "bLabel": "B5",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 11,
       "time": "11:30–12:00",
       "court": 2,
       "phase": "小组赛",
-      "a": "B6",
-      "b": "B4",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B6"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B4"
+      },
+      "stage": "group",
+      "aLabel": "B6",
+      "bLabel": "B4",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 12,
       "time": "11:30–12:00",
       "court": 3,
       "phase": "小组赛",
-      "a": "B2",
-      "b": "B3",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B2"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B3"
+      },
+      "stage": "group",
+      "aLabel": "B2",
+      "bLabel": "B3",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 13,
       "time": "12:00–12:30",
       "court": 1,
       "phase": "小组赛",
-      "a": "A1",
-      "b": "A4",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A4"
+      },
+      "stage": "group",
+      "aLabel": "A1",
+      "bLabel": "A4",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 14,
       "time": "12:00–12:30",
       "court": 2,
       "phase": "小组赛",
-      "a": "A5",
-      "b": "A3",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A5"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A3"
+      },
+      "stage": "group",
+      "aLabel": "A5",
+      "bLabel": "A3",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 15,
       "time": "12:00–12:30",
       "court": 3,
       "phase": "小组赛",
-      "a": "A6",
-      "b": "A2",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A6"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A2"
+      },
+      "stage": "group",
+      "aLabel": "A6",
+      "bLabel": "A2",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 16,
       "time": "12:30–13:00",
       "court": 1,
       "phase": "小组赛",
-      "a": "B1",
-      "b": "B4",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B4"
+      },
+      "stage": "group",
+      "aLabel": "B1",
+      "bLabel": "B4",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 17,
       "time": "12:30–13:00",
       "court": 2,
       "phase": "小组赛",
-      "a": "B5",
-      "b": "B3",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B5"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B3"
+      },
+      "stage": "group",
+      "aLabel": "B5",
+      "bLabel": "B3",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 18,
       "time": "12:30–13:00",
       "court": 3,
       "phase": "小组赛",
-      "a": "B6",
-      "b": "B2",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B6"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B2"
+      },
+      "stage": "group",
+      "aLabel": "B6",
+      "bLabel": "B2",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 19,
       "time": "13:00–13:30",
       "court": 1,
       "phase": "小组赛",
-      "a": "A1",
-      "b": "A3",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A3"
+      },
+      "stage": "group",
+      "aLabel": "A1",
+      "bLabel": "A3",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 20,
       "time": "13:00–13:30",
       "court": 2,
       "phase": "小组赛",
-      "a": "A4",
-      "b": "A2",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A4"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A2"
+      },
+      "stage": "group",
+      "aLabel": "A4",
+      "bLabel": "A2",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 21,
       "time": "13:00–13:30",
       "court": 3,
       "phase": "小组赛",
-      "a": "A5",
-      "b": "A6",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A5"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A6"
+      },
+      "stage": "group",
+      "aLabel": "A5",
+      "bLabel": "A6",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 22,
       "time": "13:30–14:00",
       "court": 1,
       "phase": "小组赛",
-      "a": "B1",
-      "b": "B3",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B3"
+      },
+      "stage": "group",
+      "aLabel": "B1",
+      "bLabel": "B3",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 23,
       "time": "13:30–14:00",
       "court": 2,
       "phase": "小组赛",
-      "a": "B4",
-      "b": "B2",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B4"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B2"
+      },
+      "stage": "group",
+      "aLabel": "B4",
+      "bLabel": "B2",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 24,
       "time": "13:30–14:00",
       "court": 3,
       "phase": "小组赛",
-      "a": "B5",
-      "b": "B6",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B5"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B6"
+      },
+      "stage": "group",
+      "aLabel": "B5",
+      "bLabel": "B6",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 25,
       "time": "14:00–14:30",
       "court": 1,
       "phase": "小组赛",
-      "a": "A1",
-      "b": "A2",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A2"
+      },
+      "stage": "group",
+      "aLabel": "A1",
+      "bLabel": "A2",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 26,
       "time": "14:00–14:30",
       "court": 2,
       "phase": "小组赛",
-      "a": "A3",
-      "b": "A6",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A3"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A6"
+      },
+      "stage": "group",
+      "aLabel": "A3",
+      "bLabel": "A6",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 27,
       "time": "14:00–14:30",
       "court": 3,
       "phase": "小组赛",
-      "a": "A4",
-      "b": "A5",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "A4"
+      },
+      "b": {
+        "t": "seed",
+        "code": "A5"
+      },
+      "stage": "group",
+      "aLabel": "A4",
+      "bLabel": "A5",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "A"
     },
     {
       "no": 28,
       "time": "14:30–15:00",
       "court": 1,
       "phase": "小组赛",
-      "a": "B1",
-      "b": "B2",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B1"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B2"
+      },
+      "stage": "group",
+      "aLabel": "B1",
+      "bLabel": "B2",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 29,
       "time": "14:30–15:00",
       "court": 2,
       "phase": "小组赛",
-      "a": "B3",
-      "b": "B6",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B3"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B6"
+      },
+      "stage": "group",
+      "aLabel": "B3",
+      "bLabel": "B6",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 30,
       "time": "14:30–15:00",
       "court": 3,
       "phase": "小组赛",
-      "a": "B4",
-      "b": "B5",
-      "stage": "group"
+      "a": {
+        "t": "seed",
+        "code": "B4"
+      },
+      "b": {
+        "t": "seed",
+        "code": "B5"
+      },
+      "stage": "group",
+      "aLabel": "B4",
+      "bLabel": "B5",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo1-uncapped",
+      "group": "B"
     },
     {
       "no": 31,
       "time": "15:00–16:00",
       "court": 1,
       "phase": "八强赛①",
-      "a": "A组第1名",
-      "b": "B组第4名",
-      "stage": "knockout"
+      "a": {
+        "t": "rank",
+        "g": "A",
+        "r": 1
+      },
+      "b": {
+        "t": "rank",
+        "g": "B",
+        "r": 4
+      },
+      "stage": "knockout",
+      "aLabel": "A组第1名",
+      "bLabel": "B组第4名",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 32,
       "time": "15:00–16:00",
       "court": 2,
       "phase": "八强赛②",
-      "a": "A组第2名",
-      "b": "B组第3名",
-      "stage": "knockout"
+      "a": {
+        "t": "rank",
+        "g": "A",
+        "r": 2
+      },
+      "b": {
+        "t": "rank",
+        "g": "B",
+        "r": 3
+      },
+      "stage": "knockout",
+      "aLabel": "A组第2名",
+      "bLabel": "B组第3名",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 33,
       "time": "15:00–16:00",
       "court": 3,
       "phase": "9–12名赛①",
-      "a": "A组第5名",
-      "b": "B组第6名",
-      "stage": "knockout"
+      "a": {
+        "t": "rank",
+        "g": "A",
+        "r": 5
+      },
+      "b": {
+        "t": "rank",
+        "g": "B",
+        "r": 6
+      },
+      "stage": "knockout",
+      "aLabel": "A组第5名",
+      "bLabel": "B组第6名",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 34,
       "time": "16:00–17:00",
       "court": 1,
       "phase": "八强赛③",
-      "a": "A组第3名",
-      "b": "B组第2名",
-      "stage": "knockout"
+      "a": {
+        "t": "rank",
+        "g": "A",
+        "r": 3
+      },
+      "b": {
+        "t": "rank",
+        "g": "B",
+        "r": 2
+      },
+      "stage": "knockout",
+      "aLabel": "A组第3名",
+      "bLabel": "B组第2名",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 35,
       "time": "16:00–17:00",
       "court": 2,
       "phase": "八强赛④",
-      "a": "A组第4名",
-      "b": "B组第1名",
-      "stage": "knockout"
+      "a": {
+        "t": "rank",
+        "g": "A",
+        "r": 4
+      },
+      "b": {
+        "t": "rank",
+        "g": "B",
+        "r": 1
+      },
+      "stage": "knockout",
+      "aLabel": "A组第4名",
+      "bLabel": "B组第1名",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 36,
       "time": "16:00–17:00",
       "court": 3,
       "phase": "9–12名赛②",
-      "a": "A组第6名",
-      "b": "B组第5名",
-      "stage": "knockout"
+      "a": {
+        "t": "rank",
+        "g": "A",
+        "r": 6
+      },
+      "b": {
+        "t": "rank",
+        "g": "B",
+        "r": 5
+      },
+      "stage": "knockout",
+      "aLabel": "A组第6名",
+      "bLabel": "B组第5名",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 37,
       "time": "17:00–18:00",
       "court": 1,
       "phase": "5–8名赛甲",
-      "a": "八强赛①负者",
-      "b": "八强赛③负者",
-      "stage": "knockout"
+      "a": {
+        "t": "lose",
+        "m": 31
+      },
+      "b": {
+        "t": "lose",
+        "m": 34
+      },
+      "stage": "knockout",
+      "aLabel": "八强赛①负者",
+      "bLabel": "八强赛③负者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 38,
       "time": "17:00–18:00",
       "court": 2,
       "phase": "5–8名赛乙",
-      "a": "八强赛②负者",
-      "b": "八强赛④负者",
-      "stage": "knockout"
+      "a": {
+        "t": "lose",
+        "m": 32
+      },
+      "b": {
+        "t": "lose",
+        "m": 35
+      },
+      "stage": "knockout",
+      "aLabel": "八强赛②负者",
+      "bLabel": "八强赛④负者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 39,
       "time": "17:00–18:00",
       "court": 3,
       "phase": "9/10名决赛",
-      "a": "9–12名赛①胜者",
-      "b": "9–12名赛②胜者",
-      "stage": "knockout"
+      "a": {
+        "t": "win",
+        "m": 33
+      },
+      "b": {
+        "t": "win",
+        "m": 36
+      },
+      "stage": "knockout",
+      "aLabel": "9–12名赛①胜者",
+      "bLabel": "9–12名赛②胜者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 40,
       "time": "18:00–19:00",
       "court": 1,
       "phase": "半决赛①",
-      "a": "八强赛①胜者",
-      "b": "八强赛③胜者",
-      "stage": "knockout"
+      "a": {
+        "t": "win",
+        "m": 31
+      },
+      "b": {
+        "t": "win",
+        "m": 34
+      },
+      "stage": "knockout",
+      "aLabel": "八强赛①胜者",
+      "bLabel": "八强赛③胜者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 41,
       "time": "18:00–19:00",
       "court": 2,
       "phase": "半决赛②",
-      "a": "八强赛②胜者",
-      "b": "八强赛④胜者",
-      "stage": "knockout"
+      "a": {
+        "t": "win",
+        "m": 32
+      },
+      "b": {
+        "t": "win",
+        "m": 35
+      },
+      "stage": "knockout",
+      "aLabel": "八强赛②胜者",
+      "bLabel": "八强赛④胜者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 42,
       "time": "18:00–19:00",
       "court": 3,
       "phase": "11/12名决赛",
-      "a": "9–12名赛①负者",
-      "b": "9–12名赛②负者",
-      "stage": "knockout"
+      "a": {
+        "t": "lose",
+        "m": 33
+      },
+      "b": {
+        "t": "lose",
+        "m": 36
+      },
+      "stage": "knockout",
+      "aLabel": "9–12名赛①负者",
+      "bLabel": "9–12名赛②负者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 43,
       "time": "19:00–20:00",
       "court": 1,
       "phase": "3/4名决赛",
-      "a": "半决赛①负者",
-      "b": "半决赛②负者",
-      "stage": "knockout"
+      "a": {
+        "t": "lose",
+        "m": 40
+      },
+      "b": {
+        "t": "lose",
+        "m": 41
+      },
+      "stage": "knockout",
+      "aLabel": "半决赛①负者",
+      "bLabel": "半决赛②负者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 44,
       "time": "19:00–20:00",
       "court": 2,
       "phase": "5/6名决赛",
-      "a": "5–8名赛甲胜者",
-      "b": "5–8名赛乙胜者",
-      "stage": "knockout"
+      "a": {
+        "t": "win",
+        "m": 37
+      },
+      "b": {
+        "t": "win",
+        "m": 38
+      },
+      "stage": "knockout",
+      "aLabel": "5–8名赛甲胜者",
+      "bLabel": "5–8名赛乙胜者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 45,
       "time": "19:00–20:00",
       "court": 3,
       "phase": "7/8名决赛",
-      "a": "5–8名赛甲负者",
-      "b": "5–8名赛乙负者",
-      "stage": "knockout"
+      "a": {
+        "t": "lose",
+        "m": 37
+      },
+      "b": {
+        "t": "lose",
+        "m": 38
+      },
+      "stage": "knockout",
+      "aLabel": "5–8名赛甲负者",
+      "bLabel": "5–8名赛乙负者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     },
     {
       "no": 46,
       "time": "20:00–21:00",
       "court": 1,
       "phase": "决赛",
-      "a": "半决赛①胜者",
-      "b": "半决赛②胜者",
-      "stage": "knockout"
+      "a": {
+        "t": "win",
+        "m": 40
+      },
+      "b": {
+        "t": "win",
+        "m": 41
+      },
+      "stage": "knockout",
+      "aLabel": "半决赛①胜者",
+      "bLabel": "半决赛②胜者",
+      "status": "upcoming",
+      "sets": [],
+      "completedSets": [],
+      "formatId": "bo3-capped"
     }
   ],
   "scoringRules": {
@@ -444,5 +1038,1230 @@
         25
       ]
     }
-  }
+  },
+  "slug": "movc2026",
+  "groups": [
+    "A",
+    "B"
+  ],
+  "teams": [
+    {
+      "code": "T01",
+      "name": "择一队",
+      "seed": "A1",
+      "group": "A",
+      "roster": [
+        {
+          "name": "王铎",
+          "number": "1",
+          "position": "副",
+          "gender": "男",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/8d4c5e3482a66bbf7e.jpg"
+        },
+        {
+          "name": "郑杰林",
+          "number": "3",
+          "position": "接应",
+          "gender": "男",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/aa5f785f9407feca03.jpg"
+        },
+        {
+          "name": "美美",
+          "number": "5",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/cf27c75785c8d478cc.jpg"
+        },
+        {
+          "name": "曹新梓",
+          "number": "6",
+          "position": "接应",
+          "gender": "女",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/4e623b59621a6b89d5.jpg"
+        },
+        {
+          "name": "辛琬珏 辛辛紫",
+          "number": "7",
+          "position": "拉拉队",
+          "gender": "女",
+          "level": "",
+          "bio": "嘿，好久不见～",
+          "photo": "assets/players-final/37d20162922812a788.jpg"
+        },
+        {
+          "name": "蔡意涛",
+          "number": "9",
+          "position": "替补",
+          "gender": "男",
+          "level": "",
+          "bio": "以球会友，聚力同行！本次赛事择一队队服，由深圳市择一供应链管理有限公司鼎力赞助。 择一专注跨境物流...",
+          "photo": "assets/players-final/58fd7e43508c98fd84.jpg"
+        },
+        {
+          "name": "向川",
+          "number": "10",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/474976b8ce5102207e.jpg"
+        },
+        {
+          "name": "于航",
+          "number": "16",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/d0a4f5830fcb4409f2.jpg"
+        },
+        {
+          "name": "耗子",
+          "number": "19",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/4110d15953fa791ca3.jpg"
+        },
+        {
+          "name": "杨文豪-Young",
+          "number": "23",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/1e986a6947e1608366.jpg"
+        },
+        {
+          "name": "杨钧皓+饼",
+          "number": "29",
+          "position": "二传副攻接应主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "这个人很懒，什么都没写",
+          "photo": "assets/players-final/5f5a143eee29c412d1.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T02",
+      "name": "Crazy4",
+      "seed": "B1",
+      "group": "B",
+      "roster": [
+        {
+          "name": "代成龙",
+          "number": "2",
+          "position": "二传",
+          "gender": "男",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/9116b6af3512540544.jpg"
+        },
+        {
+          "name": "邓子劲",
+          "number": "6",
+          "position": "接应主攻二传",
+          "gender": "男",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/7b4a039fa94ba2efab.jpg"
+        },
+        {
+          "name": "陈海彬",
+          "number": "10",
+          "position": "主攻接应",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/2e2487d66322b7b9d9.jpg"
+        },
+        {
+          "name": "洪震",
+          "number": "11",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/64254488db6279e14d.jpg"
+        },
+        {
+          "name": "陈雪韵",
+          "number": "13",
+          "position": "二传",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/cf2db2de9aff5ce3b9.jpg"
+        },
+        {
+          "name": "野猪",
+          "number": "14",
+          "position": "副攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/dcf3f1a4451947aedc.jpg"
+        },
+        {
+          "name": "关文杰",
+          "number": "16",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/eb585d44043fbcbb05.jpg"
+        },
+        {
+          "name": "邱浩鑫",
+          "number": "18",
+          "position": "副攻",
+          "gender": "男",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/f52e69543ff12cf514.jpg"
+        },
+        {
+          "name": "懒懒",
+          "number": "18",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/016d084233d43a6837.jpg"
+        },
+        {
+          "name": "兰亭序",
+          "number": "37",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/627509dd56cae5a59f.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T03",
+      "name": "指望另一队",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "cd",
+          "number": "2",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/f667a7c3ba36bc61aa.jpg"
+        },
+        {
+          "name": "沈玺+神犀呀",
+          "number": "2",
+          "position": "主攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/588ffee19a4eb3f03c.jpg"
+        },
+        {
+          "name": "吴深源小吴",
+          "number": "3",
+          "position": "副攻接应",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/04e4f4498f223432ad.jpg"
+        },
+        {
+          "name": "朴永梅+小宝",
+          "number": "3",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/980fbb418134452dbb.jpg"
+        },
+        {
+          "name": "周云冲（zyc）",
+          "number": "6",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/60164ef35e3d40d680.jpg"
+        },
+        {
+          "name": "吴盛理",
+          "number": "8",
+          "position": "接应",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/84e54aeaa317bf724e.jpg"
+        },
+        {
+          "name": "继业",
+          "number": "9",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/9042f4bea3d484acc9.jpg"
+        },
+        {
+          "name": "小徐",
+          "number": "12",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "努力传出更好球",
+          "photo": "assets/players-final/e29fe04f9463cfefbf.jpg"
+        },
+        {
+          "name": "陈泽婷➕什么",
+          "number": "20",
+          "position": "主攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/052ab5c68643b4726b.jpg"
+        },
+        {
+          "name": "黄世杰",
+          "number": "21",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/b523e111c08f636222.jpg"
+        },
+        {
+          "name": "李晓诗 摸鱼",
+          "number": "72",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/237c8e3bdb4d1fe101.jpg"
+        },
+        {
+          "name": "林圳标（耶稣）",
+          "number": "1023",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/ea6ef4efe52d196a06.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T04",
+      "name": "要胡七小对",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "方昊珏juejue",
+          "number": "0",
+          "position": "二传",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c343971fd2a4e6c8e9.jpg"
+        },
+        {
+          "name": "一梅",
+          "number": "1",
+          "position": "主攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/80dce3568b5f1e3a44.jpg"
+        },
+        {
+          "name": "✈️",
+          "number": "2",
+          "position": "主攻，副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/faf44afe67b860e125.jpg"
+        },
+        {
+          "name": "刘思钊",
+          "number": "4",
+          "position": "自由人主攻接应副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/3e7cad1a1f5378fdab.jpg"
+        },
+        {
+          "name": "许冰冰",
+          "number": "8",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/d9fa5e5a58bacf83d9.jpg"
+        },
+        {
+          "name": "庄如城(如城)",
+          "number": "10",
+          "position": "副攻主攻接应",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/74065394788003b7ea.jpg"
+        },
+        {
+          "name": "李雅妮（nn）",
+          "number": "13",
+          "position": "后排自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/fd048435c309847696.jpg"
+        },
+        {
+          "name": "杨闯",
+          "number": "15",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/0c89d41553428bbe2b.jpg"
+        },
+        {
+          "name": "开业（点滴）",
+          "number": "18",
+          "position": "副攻，主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "偶尔失误，有益身心健康",
+          "photo": "assets/players-final/50864cd5f93409a0cf.jpg"
+        },
+        {
+          "name": "罗立宗",
+          "number": "22",
+          "position": "接应",
+          "gender": "男",
+          "level": "",
+          "bio": "。。。。。。没印象",
+          "photo": "assets/players-final/5e1dbf2bad8fdfa9cc.jpg"
+        },
+        {
+          "name": "吴正莛",
+          "number": "24",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/3353aa8f69dff09f6e.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T05",
+      "name": "避风塘小酒馆",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "zaakhong",
+          "number": "2",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/30597a89dfdaebf3ee.jpg"
+        },
+        {
+          "name": "小帅",
+          "number": "3",
+          "position": "自由人",
+          "gender": "男",
+          "level": "",
+          "bio": "如果我的帅让你感到困扰，那我道歉好吗",
+          "photo": "assets/players-final/b1a75ba877f2dc8a9d.jpg"
+        },
+        {
+          "name": "刘振东 咚咚",
+          "number": "4",
+          "position": "自由人",
+          "gender": "男",
+          "level": "",
+          "bio": "祝大家玩得开心（点外卖的朋友可以叫我送Grab",
+          "photo": "assets/players-final/4fd935dea5fb139058.jpg"
+        },
+        {
+          "name": "阿迪力(阿呆)",
+          "number": "4",
+          "position": "边攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c785d5b5bb7763b71c.jpg"
+        },
+        {
+          "name": "曾维涛",
+          "number": "7",
+          "position": "接应",
+          "gender": "男",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/20f07c37ebb26bc798.jpg"
+        },
+        {
+          "name": "徐大伟",
+          "number": "11",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/5b9ad285f0f0e1d04e.jpg"
+        },
+        {
+          "name": "66",
+          "number": "14",
+          "position": "二传",
+          "gender": "女",
+          "level": "一级",
+          "bio": "认认真真打球 开开心心喝酒",
+          "photo": "assets/players-final/6504f78e77773f9b2e.jpg"
+        },
+        {
+          "name": "刘思芸 顿妹",
+          "number": "18",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/16bdedcc1146959730.jpg"
+        },
+        {
+          "name": "何靖（立青）",
+          "number": "25",
+          "position": "自由",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/78c5d1708dfe216c52.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T06",
+      "name": "妖魔鬼怪快离开",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "赵嘉威",
+          "number": "1",
+          "position": "自由人",
+          "gender": "男",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/4e477b161497e8a45e.jpg"
+        },
+        {
+          "name": "刘泽鹏pp",
+          "number": "2",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/29bf601393d8742191.jpg"
+        },
+        {
+          "name": "小玉",
+          "number": "3",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c41c75b934d02e3dd6.jpg"
+        },
+        {
+          "name": "樊依凡",
+          "number": "6",
+          "position": "替补",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/5aad8a944a1f53e6b0.jpg"
+        },
+        {
+          "name": "zjl",
+          "number": "8",
+          "position": "替补",
+          "gender": "男",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/54633d18338a4d721e.jpg"
+        },
+        {
+          "name": "曾晓婷",
+          "number": "9",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/467eb94021ce5405dc.jpg"
+        },
+        {
+          "name": "马骏锐",
+          "number": "10",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/fc2589434165a03592.jpg"
+        },
+        {
+          "name": "姑苏",
+          "number": "12",
+          "position": "板凳",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/3fe99d33aa7c3e32d8.jpg"
+        },
+        {
+          "name": "小蓝",
+          "number": "16",
+          "position": "替补",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/5f358c882af8d9b03f.jpg"
+        },
+        {
+          "name": "芷欣",
+          "number": "18",
+          "position": "边攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/f4e7ead78a80c9a768.jpg"
+        },
+        {
+          "name": "王芊喜+七娃",
+          "number": "25",
+          "position": "接应",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/363ad5281ef58e2d2d.jpg"
+        },
+        {
+          "name": "刘垟",
+          "number": "96",
+          "position": "边攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/f7241cefc2b3176f4f.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T07",
+      "name": "2N+1",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "黄珠清",
+          "number": "2",
+          "position": "主攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/15f73f0fbdbf5b7f1a.jpg"
+        },
+        {
+          "name": "杨堃",
+          "number": "5",
+          "position": "替补",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/3932aacb5e49ce5c14.jpg"
+        },
+        {
+          "name": "朱思盈",
+          "number": "6",
+          "position": "主攻",
+          "gender": "女",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/a1359bb165d860e9fa.jpg"
+        },
+        {
+          "name": "陈楚辉",
+          "number": "11",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/6fa2a91f8e92e5f568.jpg"
+        },
+        {
+          "name": "林嘉荣",
+          "number": "14",
+          "position": "小主",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/2c1d67056a08adca63.jpg"
+        },
+        {
+          "name": "郭宇立",
+          "number": "16",
+          "position": "接应，自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/e57652491afe302859.jpg"
+        },
+        {
+          "name": "王泽帅 小狮子",
+          "number": "21",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/ac5f603cb82dccc245.jpg"
+        },
+        {
+          "name": "罗涵",
+          "number": "22",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/2c1a9eb71e2950edcd.jpg"
+        },
+        {
+          "name": "王子豪 + 麋鹿",
+          "number": "23",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c0a83d0ee41bcfeadf.jpg"
+        },
+        {
+          "name": "lyl",
+          "number": "30",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/9cfafd784b36a02a8e.jpg"
+        },
+        {
+          "name": "刘助润（润）",
+          "number": "66",
+          "position": "主攻，自由人",
+          "gender": "男",
+          "level": "",
+          "bio": "要要要",
+          "photo": "assets/players-final/9a3a897c7ac31cff31.jpg"
+        },
+        {
+          "name": "邱于葶 ko",
+          "number": "99",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/62114d4d3bebb7278c.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T08",
+      "name": "服从安排2.0",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "陈焯均",
+          "number": "2",
+          "position": "主副接",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/8a1c28478091a7e5c2.jpg"
+        },
+        {
+          "name": "罗昕悦",
+          "number": "3",
+          "position": "接应自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/4ce769eb3d9e024877.jpg"
+        },
+        {
+          "name": "叶燿嘉",
+          "number": "3",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/dc6e7700847b3150f6.jpg"
+        },
+        {
+          "name": "林子轩 林达浪",
+          "number": "3",
+          "position": "接应",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/a469d1068805dd69d4.jpg"
+        },
+        {
+          "name": "刘嘉杰 tek",
+          "number": "4",
+          "position": "主副二",
+          "gender": "男",
+          "level": "",
+          "bio": "出出汗",
+          "photo": "assets/players-final/5e2aadc8a72297fc92.jpg"
+        },
+        {
+          "name": "郑锐楠",
+          "number": "5",
+          "position": "自由人",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/5aaa055c5570cc6860.jpg"
+        },
+        {
+          "name": "郑子墨",
+          "number": "6",
+          "position": "副攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/0caf23aa7a3bcbd090.jpg"
+        },
+        {
+          "name": "刘杰+大菠萝",
+          "number": "7",
+          "position": "二传",
+          "gender": "男",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/142db508cfe9c98e62.jpg"
+        },
+        {
+          "name": "程林",
+          "number": "7",
+          "position": "二传自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/bc5ceded0f5b4a28f9.jpg"
+        },
+        {
+          "name": "王科杰",
+          "number": "8",
+          "position": "随机",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/bacdafe4f54ba7162a.jpg"
+        },
+        {
+          "name": "谢颖（lazy）",
+          "number": "9",
+          "position": "攻手、自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/97dcda0ef1f7d65cca.jpg"
+        },
+        {
+          "name": "陈思淇十七",
+          "number": "17",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c828df75dcbb9b99d4.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T09",
+      "name": "VBG",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "李泽林",
+          "number": "3",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/96aefa6ef559dec1c9.jpg"
+        },
+        {
+          "name": "杨帆",
+          "number": "6",
+          "position": "主副",
+          "gender": "女",
+          "level": "一级",
+          "bio": "",
+          "photo": "assets/players-final/c6e235f0f2117baea4.jpg"
+        },
+        {
+          "name": "于畅",
+          "number": "7",
+          "position": "主攻",
+          "gender": "男",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/3615375f4dae21ddcb.jpg"
+        },
+        {
+          "name": "董含灵Kate",
+          "number": "8",
+          "position": "啥都不太行",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/aec08942fdfd6fc48d.jpg"
+        },
+        {
+          "name": "吴莘婷（吴恩颂）",
+          "number": "11",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/b84f37b1657ce7440c.jpg"
+        },
+        {
+          "name": "杨凯程",
+          "number": "13",
+          "position": "主攻",
+          "gender": "男",
+          "level": "健将",
+          "bio": "",
+          "photo": "assets/players-final/ce6b5547c0850b3d4a.jpg"
+        },
+        {
+          "name": "Vito",
+          "number": "17",
+          "position": "自由人",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c86cb24229081f9733.jpg"
+        },
+        {
+          "name": "罗煌献 螃蟹",
+          "number": "18",
+          "position": "接应",
+          "gender": "男",
+          "level": "",
+          "bio": "啦啦啦",
+          "photo": "assets/players-final/5a69b05fc90fdf8dcd.jpg"
+        },
+        {
+          "name": "东宫",
+          "number": "89",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/58a24d232bb48e4a21.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T10",
+      "name": "NO IDEA",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "魏青元",
+          "number": "2",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/8f16bc54ae647ddd92.jpg"
+        },
+        {
+          "name": "许瑾熙 小许",
+          "number": "3",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "往花花身上打",
+          "photo": "assets/players-final/acd076441be7fe86b3.png"
+        },
+        {
+          "name": "刘汶璨",
+          "number": "7",
+          "position": "主攻",
+          "gender": "女",
+          "level": "",
+          "bio": "大牌从不自我介绍",
+          "photo": "assets/players-final/71273ea1307624cbb5.jpg"
+        },
+        {
+          "name": "好风",
+          "number": "7",
+          "position": "凑数",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/d4723acc48285942ff.jpg"
+        },
+        {
+          "name": "可子",
+          "number": "9",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/02eb06d51b94f79bb6.jpg"
+        },
+        {
+          "name": "康康",
+          "number": "10",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "我们的愿望是：世界和平！",
+          "photo": "assets/players-final/1b41bbd4341174529f.jpg"
+        },
+        {
+          "name": "钟晶鑫 西柚",
+          "number": "12",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "早点睡觉",
+          "photo": "assets/players-final/6846236c0a8f0afb0b.jpg"
+        },
+        {
+          "name": "仪敏",
+          "number": "17",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/589ffcd3c6ff8eacc9.jpg"
+        },
+        {
+          "name": "肖宇",
+          "number": "33",
+          "position": "二传",
+          "gender": "男",
+          "level": "一级",
+          "bio": "不想打二传的副攻不是好主攻",
+          "photo": "assets/players-final/bfa362c49167646b03.jpg"
+        },
+        {
+          "name": "徐思静 花花",
+          "number": "37",
+          "position": "二传",
+          "gender": "女",
+          "level": "",
+          "bio": "驾校校花（笑话）",
+          "photo": "assets/players-final/ba0ca973a4c89601aa.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T11",
+      "name": "连滚带爬队",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "蒙程",
+          "number": "1",
+          "position": "替补",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/76373cce0d9f27a5a2.jpg"
+        },
+        {
+          "name": "假大动",
+          "number": "3",
+          "position": "主攻",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/bd6bd7a8b536ee3447.jpg"
+        },
+        {
+          "name": "孔",
+          "number": "4",
+          "position": "副",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/5aa2e40c3921dea5e6.jpg"
+        },
+        {
+          "name": "（Gary）",
+          "number": "5",
+          "position": "自由人",
+          "gender": "男",
+          "level": "",
+          "bio": "111",
+          "photo": "assets/players-final/a77ea6af16b1c0087f.jpg"
+        },
+        {
+          "name": "潇潇",
+          "number": "7",
+          "position": "主攻副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/a8b92d352acfda33d4.jpg"
+        },
+        {
+          "name": "磊",
+          "number": "9",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/48c44fc8a46f9e42c1.jpg"
+        },
+        {
+          "name": "曾权",
+          "number": "25",
+          "position": "二传",
+          "gender": "男",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/c4d6a45c1cdaf80005.jpg"
+        },
+        {
+          "name": "芳芳",
+          "number": "27",
+          "position": "接应",
+          "gender": "女",
+          "level": "",
+          "bio": "",
+          "photo": "assets/players-final/a535b10d6c547e43ba.jpg"
+        }
+      ]
+    },
+    {
+      "code": "T12",
+      "name": "下一隊",
+      "seed": "",
+      "group": "",
+      "roster": [
+        {
+          "name": "黄子豪（WY）",
+          "number": "1",
+          "position": "二传",
+          "gender": "男",
+          "level": "二级",
+          "bio": ".",
+          "photo": "assets/players-final/9a8560ab02142307c8.jpg"
+        },
+        {
+          "name": "Calvin",
+          "number": "2",
+          "position": "主攻",
+          "gender": "男",
+          "level": "其他 沙排一级",
+          "bio": "",
+          "photo": "assets/players-final/e89459044285110c04.jpg"
+        },
+        {
+          "name": "蒋志鸿 Zane",
+          "number": "6",
+          "position": "副攻",
+          "gender": "男",
+          "level": "二级",
+          "bio": "",
+          "photo": "assets/players-final/b7595b5b8a998a14b0.jpg"
+        },
+        {
+          "name": "曾譯萱",
+          "number": "9",
+          "position": "Libero",
+          "gender": "女",
+          "level": "",
+          "bio": "排壇迪麗熱巴",
+          "photo": "assets/players-final/081fa04dc9cb8b412a.jpg"
+        },
+        {
+          "name": "纪静文+余余",
+          "number": "10",
+          "position": "主攻接应",
+          "gender": "女",
+          "level": "",
+          "bio": "爱拍点小视频分享排球",
+          "photo": "assets/players-final/8fb3925b518b984cf0.jpg"
+        },
+        {
+          "name": "李佳濠（会好起来的）",
+          "number": "17",
+          "position": "副攻",
+          "gender": "男",
+          "level": "",
+          "bio": "林北爱打排",
+          "photo": "assets/players-final/429e7844e23c47c213.jpg"
+        },
+        {
+          "name": "李一鸣 Lucas",
+          "number": "22",
+          "position": "主攻",
+          "gender": "男",
+          "level": "",
+          "bio": "略略略",
+          "photo": "assets/players-final/ab8105952247728060.jpg"
+        },
+        {
+          "name": "徐霖",
+          "number": "71",
+          "position": "自由人",
+          "gender": "女",
+          "level": "",
+          "bio": "●^●",
+          "photo": "assets/players-final/79ea58622513e03da5.jpg"
+        }
+      ]
+    }
+  ],
+  "albums": [],
+  "announcements": [],
+  "rankingOverrides": {},
+  "drawAssignmentsConfirmed": false,
+  "archived": false,
+  "formatConfirmed": true
 }

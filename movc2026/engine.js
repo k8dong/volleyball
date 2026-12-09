@@ -1,0 +1,10 @@
+'use strict';window.MOVCEngine=(()=>{
+function won(m){return(m.sets||[]).reduce((w,s,i)=>{if(m.status==='final'||(m.completedSets||[]).includes(i+1)){if(s[0]>s[1])w[0]++;if(s[1]>s[0])w[1]++;}return w},[0,0])}
+const ratio=(a,b)=>b?a/b:a?Infinity:0;
+const compare=(a,b)=>{for(const k of ['points','z'])if(a[k]!==b[k])return a[k]>b[k]?-1:1;return 0};
+function rows(d,g){const rr=d.teams.filter(t=>t.group===g).map(t=>({code:t.code,wins:0,points:0,sw:0,sl:0,pf:0,pa:0}));const map=Object.fromEntries(rr.map(r=>[r.code,r]));for(const m of d.matches.filter(m=>m.stage==='group'&&m.group===g&&m.status==='final')){const a=map[resolve(d,m.a)],b=map[resolve(d,m.b)];if(!a||!b)continue;const [wa,wb]=won(m);a.sw+=wa;a.sl+=wb;b.sw+=wb;b.sl+=wa;for(const [x,y]of m.sets){a.pf+=x;a.pa+=y;b.pf+=y;b.pa+=x}const w=wa>wb?a:b,l=wa>wb?b:a;w.wins++;w.points+=1;l.points+=0}for(const r of rr){r.c=ratio(r.sw,r.sl);r.z=ratio(r.pf,r.pa)}rr.sort(compare);return rr}
+function resolve(d,ref,depth=0){if(depth>20||!ref)return null;if(typeof ref==='string')return d.teams.some(t=>t.code===ref)?ref:null;if(ref.t==='seed')return d.teams.find(t=>t.seed===ref.code)?.code||null;if(ref.t==='team')return ref.code;if(ref.t==='rank'){const ms=d.matches.filter(m=>m.stage==='group'&&m.group===ref.g);let rr=rows(d,ref.g);if(rr.length!==6||ms.length!==15||ms.some(m=>m.status!=='final'))return null;const manual=d.rankingOverrides?.[ref.g];if(manual)rr.sort((a,b)=>manual.indexOf(a.code)-manual.indexOf(b.code));else if(rr.some((r,i)=>i&&compare(r,rr[i-1])===0))return null;return rr[ref.r-1]?.code||null}const m=d.matches.find(m=>m.no===ref.m);if(!m||m.status!=='final')return null;const w=won(m);return resolve(d,(ref.t==='win')===(w[0]>w[1])?m.a:m.b,depth+1)}
+function validSet(a,b,i,capped=true){const target=i===2?15:25,cap=capped?(i===2?25:30):Infinity,hi=Math.max(a,b),lo=Math.min(a,b);return(hi===target&&lo<=target-2)||(hi>target&&hi<cap&&hi-lo===2)||(hi===cap&&lo>=cap-2&&lo<cap)}
+
+return {won,ratio,compare,rows,resolve,validSet};
+})();

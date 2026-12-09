@@ -1,0 +1,2 @@
+'use strict';
+(()=>{const buttons=[...document.querySelectorAll('.admin-tabs button')];function select(id){buttons.forEach(b=>{const el=document.getElementById(b.dataset.panel).closest('.panel'),active=b.dataset.panel===id;el.hidden=!active;if(active&&el.tagName==='DETAILS')el.open=true;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});}buttons.forEach(b=>b.onclick=()=>select(b.dataset.panel));select('score-form')})();
